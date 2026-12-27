@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111c30;
+  border-bottom: 1px solid #26344a;
+}
+
+.header h1 {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.live-status {
+  color: #39e58c;
+  font-weight: bold;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 18px;
+  background: #152238;
+}
+
+.navbar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #39e58c;
+}
+
+main {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.match-card {
+  background: linear-gradient(135deg, #173b36, #152238);
+  border: 1px solid #31584e;
+  border-radius: 18px;
+  padding: 35px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.match-label {
+  color: #39e58c;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.match-card h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.match-info {
+  color: #aab8c9;
+}
+
+.score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 65px;
+  margin: 35px 0;
+}
+
+.score h3 {
+  font-size: 23px;
+  color: #39e58c;
+}
+
+.score p {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.score span {
+  color: #aab8c9;
+}
+
+.versus {
+  color: #94a3b8;
+  font-weight: bold;
+}
+
+.match-message {
+  color: #39e58c;
+  margin-top: 15px;
+}
+
+.content-card {
+  background: #152238;
+  border: 1px solid #263a54;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.content-card h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.content-card p {
+  color: #aab8c9;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #94a3b8;
+  background: #111c30;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 18px;
+  }
+
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .navbar {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .score {
+    gap: 20px;
+  }
+
+  .match-card {
+    padding: 22px 12px;
+  }
+}
